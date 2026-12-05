@@ -1,0 +1,9 @@
+{
+  "appointment": "2026-12-10",
+  "purpose": "Fictional example: prepare for a routine follow-up conversation.",
+  "events": [
+    {"date": "2026-12-03", "note": "Wrote down questions after reviewing my calendar."},
+    {"date": "2026-12-01", "note": "Started keeping dated notes for the visit."}
+  ],
+  "questions": ["What should I record before our next conversation?", "How can I get a copy of the visit summary?"]
+}
